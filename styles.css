@@ -119,6 +119,9 @@ a.coauthor-underline {
     .mobile-break {
         display: inline;
     }
+    .desktop-break {
+        display: none;
+    }
     body {
         align-items: flex-start;  /* push content to the top */
         padding-top: 100px;        /* add some breathing room from the top */
