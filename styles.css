@@ -100,43 +100,6 @@ a.coauthor-underline {
     margin-top: -0px; /* adjust to crop top */
 }
 
-.mood-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 8px;
-    margin-bottom: 18px;
-}
-
-.mood-btn {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    border: 1.5px solid black;
-    cursor: pointer;
-    padding: 0;
-    transition: transform 0.15s;
-}
-
-.mood-btn:hover {
-    transform: scale(1.2);
-}
-
-#btn-original {
-    background-color: white;
-}
-
-#btn-happy {
-    background-color: #E8820C;
-}
-
-#btn-sad {
-    background-color: #0166FF;
-}
-
-#btn-xcx {
-    background-color: #4CAF50;
-}
-
 .tagline {
     white-space: nowrap;
 }
