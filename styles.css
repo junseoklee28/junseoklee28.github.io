@@ -108,6 +108,34 @@ a.coauthor-underline {
     display: none;
 }
 
+/* Work in progress */
+.wip {
+    margin-top: 40px;
+    text-align: left;
+}
+
+.section-title {
+    font-size: 16px;
+    font-weight: 700;
+    margin: 0 0 14px;
+}
+
+.wip-list {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.wip-list li {
+    list-style-type: disc;
+    font-size: 16px;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+.wip-list li::marker {
+    color: #000;
+}
+
 @media (max-width: 767px) {
     .info {
         font-size: 12px;
@@ -118,6 +146,12 @@ a.coauthor-underline {
     }
     .mobile-break {
         display: inline;
+    }
+    .section-title {
+        font-size: 13px;
+    }
+    .wip-list li {
+        font-size: 12px;
     }
     .desktop-break {
         display: none;
